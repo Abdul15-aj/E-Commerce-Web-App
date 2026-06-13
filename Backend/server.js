@@ -21,7 +21,6 @@ app.get('/api/health', (req, res) => {
     res.json({ status: "ONLINE", message: "E-commerce core systems functioning perfectly" });
 });
 
-app.listen(PORT, () => {
-    console.log(`==================================================`);
-    console.log(`Backend Application engine spinning up securely on port ${PORT}`);
+app.get('/', (req, res) => {
+    res.send('Backend Application engine spinning up securely!');
 });
