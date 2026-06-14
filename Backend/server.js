@@ -6,8 +6,11 @@ const authRoutes = require('./routes/auth');
 const productRoutes = require('./routes/products'); // Import products routing
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 10000;
 const orderRoutes = require('./routes/orders');
+app.listen(PORT, () => {
+    console.log(`Backend Application engine spinning up securely on port ${PORT}`);
+});
 app.use('/api/orders', orderRoutes); // Mount beneath your existing product routes
 
 app.use(cors());
